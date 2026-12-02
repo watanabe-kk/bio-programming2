@@ -23,7 +23,7 @@ int main(void){
     sum=0.0;
     for(int i=0;i<loop;i++){
         for(int j=0;j<n;j++){
-            sum+=(a[j]*invb[j])*(c[j]*invd[j]);
+            sum+=(a[j]/b[j])*(c[j]/d[j]);
         }
     }
     end=clock();
@@ -31,4 +31,8 @@ int main(void){
     printf("time1:%f\n",(double)(end-start)/CLOCKS_PER_SEC);
 
     return 0;
+    //掛け算　最適化なし 2.024526
+    //掛け算　最適化あり 0.538650
+    //割り算　最適化なし 2.041051
+    //割り算　最適化あり 1.127780
 }

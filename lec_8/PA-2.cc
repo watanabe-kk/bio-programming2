@@ -33,4 +33,6 @@ int main(void){
     cout<<sum2<<" "<<(double)(end-start)/CLOCKS_PER_SEC<<"s"<<endl;
 
     return 0;
+    //配列順　0.379396s
+    //ランダム 4.265s
 }
