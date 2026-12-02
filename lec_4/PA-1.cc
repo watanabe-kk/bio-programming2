@@ -17,4 +17,6 @@ int main(void){
         }
     }
     grey_image.save("grey.png");
+
+    return 0;
 }
