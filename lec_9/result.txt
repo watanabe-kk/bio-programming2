@@ -1,0 +1,4 @@
+S1|Liver|Healthy|12.5
+S2|Breast|Healthy|15.0
+S3|Liver|Tumor|14.0
+S4|Breast|Tumor|1.2
